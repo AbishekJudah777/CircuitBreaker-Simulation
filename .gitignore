@@ -1,0 +1,14 @@
+# Build outputs
+target/
+.idea/
+*.class
+
+# Vim swap files
+*.swp
+*.swo
+*.swn
+:*
+
+# Massive simulation raw output files
+results/
+*.txt
